@@ -103,7 +103,7 @@
 
 .boxGrid {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
   gap: $spacing-2xl;
   width: 100%;
   max-width: 800px;
@@ -115,7 +115,7 @@
   }
 
   @media (max-width: $breakpoint-mobile) {
-    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
     gap: $spacing-lg;
     max-width: 400px;
   }
